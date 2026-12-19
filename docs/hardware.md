@@ -10,6 +10,8 @@
 | 5 | Push buttons | Momentary, normally open | Four media-key buttons and the macro button |
 | 1 | USB-C cable | Data capable | Power and programming |
 
+The 3D-printed enclosure in `enclosure/` uses a different set: four mouse switches (three front keys and a top button) and a WS2812 2020 LED strip. The firmware and the pin map below do not support this set yet. The parts, the hardware and the assembly of the enclosure are in [enclosure/README.md](../enclosure/README.md).
+
 ## Microcontroller
 
 - ESP32-C3: 32-bit RISC-V, single core, 160 MHz, 400 KB SRAM, 4 MB flash, Bluetooth 5 (LE).

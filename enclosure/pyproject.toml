@@ -1,0 +1,10 @@
+[project]
+name = "enclosure"
+version = "0.1.0"
+description = "3D-printed enclosure of the MultifunctionalKnob, modelled with build123d"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "build123d>=0.13.0",
+    "ocp-vscode>=4.3.0",
+]

@@ -4,3 +4,6 @@
 .vscode/ipch
 .DS_Store
 artifacts/
+enclosure/build/
+enclosure/.venv/
+__pycache__/
