@@ -24,6 +24,8 @@ A configurable Bluetooth knob for a computer, built on the ESP32-C3. It pairs as
 
 ESP32-C3 Super Mini, an EC11 rotary encoder with push button, an SSD1306 128x32 I2C OLED, and five push buttons. The pin map and the wiring are in [docs/hardware.md](docs/hardware.md).
 
+The 3D-printed enclosure in [enclosure/](enclosure/README.md) has four buttons (three front keys and a top button) and a WS2812 2020 LED strip around its edge. The firmware does not support this layout yet: it expects five buttons and has no LED strip support.
+
 ## Development
 
 ```bash
@@ -49,6 +51,7 @@ include/   Configuration constants, enums, event types, shared state
 lib/       Encoder and button drivers
 boards/    Board definition for the ESP32-C3 Super Mini
 docs/      Hardware, development and architecture documentation
+enclosure/ 3D-printed enclosure, modelled in Python with build123d
 ```
 
 **License:** not decided yet.
